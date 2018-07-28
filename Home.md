@@ -1,1 +1,1 @@
-Welcome to the whmcs-module wiki!
+Please see [installation instructions](wiki/Install)
